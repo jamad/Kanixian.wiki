@@ -1,6 +1,4 @@
-* note 
-
-* opened `kani.pyxres` by `pyxel edit kani.pyxres`
+* could see the content `kani.pyxres` by the command `pyxel edit kani.pyxres`
 
 |image|preview|
 |-|-|
