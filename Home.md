@@ -1,4 +1,9 @@
 
+|image|preview|
+|-|-|
+|alt+1 to save screenshot on Desktop |![pyxel-20240612-000253](https://github.com/jamad/Kanixian/assets/949913/4f36ab5e-76bb-4f1f-91c3-cbcc7acdf37b)|
+
+
 * saw https://github.com/kitao/pyxel/issues/83, so using the default text size to display info
 * could see the content `kani.pyxres` by the command `pyxel edit kani.pyxres`
 
