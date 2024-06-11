@@ -1,3 +1,5 @@
+
+* saw https://github.com/kitao/pyxel/issues/83, so using the default text size to display info
 * could see the content `kani.pyxres` by the command `pyxel edit kani.pyxres`
 
 |image|preview|
