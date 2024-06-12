@@ -6,6 +6,11 @@
 |wiki can display animated gif|![pyxel-20240612-004615](https://github.com/jamad/Kanixian/assets/949913/7dd9d268-842d-49e0-a96a-6323a81e604a)|
 |alt+3 could cause the error <br><br>  thread '<unnamed>' panicked at D:\a\pyxel\pyxel\crates\pyxel-engine\src\screencast.rs:28:38:<br> index out of bounds: the len is 16 but the index is 16 <br> note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace |![image](https://github.com/jamad/Kanixian/assets/949913/8bcb985c-4365-4467-a57c-2f3102308665)|
 
+|480x640 is slow|![pyxel-20240612-132128](https://github.com/jamad/Kanixian/assets/949913/44e14691-872e-4092-b312-40a0fd4aa1c7)|
+
+
+
+
 
 * saw https://github.com/kitao/pyxel/issues/83, so using the default text size to display info
 * could see the content `kani.pyxres` by the command `pyxel edit kani.pyxres`
